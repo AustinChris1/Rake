@@ -1,6 +1,6 @@
 # RAKE - Trapped-candle leaderboard (Base)
 
-_Auto-generated 2026-12-03T11:20:45.840Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
+_Auto-generated 2026-12-04T07:51:25.443Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
 
 | token | rake % | inflow | to the house | window end block |
 |---|---:|---:|---:|---|
@@ -10,7 +10,6 @@ _Auto-generated 2026-12-03T11:20:45.840Z. Every row is a 1h window of real swaps
 | Anthropic `0xbc6066cc…` | 403.9% | $13 | $51 | 59765980 |
 | LSK `0xac485391…` | 379% | $5,699 | $21,600 | 51296293 |
 | Reboot `0x6f18277e…` | 358.5% | $990 | $3,548 | 53527758 |
-| ANTc `0xb2000000…` | 327.7% | $4,556 | $14,930 | 62098192 |
 | BASEJUICE `0xb2000000…` | 261.3% | $301 | $787 | 50862459 |
 | HYPE `0x15d0e0c5…` | 148.9% | $2,767 | $4,120 | 64413647 |
 | VIBES `0xeffc8815…` | 146.2% | $6,313 | $9,231 | 50747782 |
@@ -19,7 +18,8 @@ _Auto-generated 2026-12-03T11:20:45.840Z. Every row is a 1h window of real swaps
 | VELVET `0xbf927b84…` | 108.3% | $40,984 | $44,406 | 52136158 |
 | FLOWER `0x3e12b9d6…` | 105.2% | $89 | $94 | 51409349 |
 | NOCK `0x9b5e262c…` | 97% | $3,356 | $3,257 | 52266702 |
+| xdp `0x07b3d902…` | 88.2% | $2,901 | $2,557 | 65053615 |
 
 ## Self-check - does a high rake predict anything?
 
-Of 580 high-rake events (≥50%), **3%** were down ≥30% twelve hours later. Base rate across 1014 low-rake events: **4%**. **In this sample, high rake did NOT predict drawdown better than baseline.** The receipts stand either way.
+Of 581 high-rake events (≥50%), **3%** were down ≥30% twelve hours later. Base rate across 1017 low-rake events: **4%**. **In this sample, high rake did NOT predict drawdown better than baseline.** The receipts stand either way.
