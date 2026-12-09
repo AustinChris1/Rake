@@ -1,6 +1,6 @@
 # RAKE - Trapped-candle leaderboard (Base)
 
-_Auto-generated 2026-12-09T02:31:27.721Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
+_Auto-generated 2026-12-09T16:27:22.520Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
 
 | token | rake % | inflow | to the house | window end block |
 |---|---:|---:|---:|---|
@@ -22,4 +22,4 @@ _Auto-generated 2026-12-09T02:31:27.721Z. Every row is a 1h window of real swaps
 
 ## Self-check - does a high rake predict anything?
 
-Of 581 high-rake events (≥50%), **3%** were down ≥30% twelve hours later. Base rate across 1028 low-rake events: **4%**. **In this sample, high rake did NOT predict drawdown better than baseline.** The receipts stand either way.
+Of 582 high-rake events (≥50%), **3%** were down ≥30% twelve hours later. Base rate across 1029 low-rake events: **3%**. **In this sample, high rake did NOT predict drawdown better than baseline.** The receipts stand either way.
