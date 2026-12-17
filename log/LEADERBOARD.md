@@ -1,11 +1,12 @@
 # RAKE - Trapped-candle leaderboard (Base)
 
-_Auto-generated 2026-12-17T19:43:23.417Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
+_Auto-generated 2026-12-17T23:34:04.905Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
 
 | token | rake % | inflow | to the house | window end block |
 |---|---:|---:|---:|---|
 | MUc `0xb2000000…` | 9172.3% | $137 | $12,599 | 55710624 |
 | ClawBank `0x16332535…` | 4594% | $11 | $520 | 51147807 |
+| SETZ `0x020eaeee…` | 1857.7% | $32 | $593 | 71799531 |
 | BLUECHIP `0xb2000000…` | 423.2% | $1,967 | $8,324 | 52196914 |
 | Anthropic `0xbc6066cc…` | 403.9% | $13 | $51 | 59765980 |
 | LSK `0xac485391…` | 379% | $5,699 | $21,600 | 51296293 |
@@ -18,7 +19,6 @@ _Auto-generated 2026-12-17T19:43:23.417Z. Every row is a 1h window of real swaps
 | AERO `0x940181a9…` | 127.8% | $179,712 | $229,649 | 52258061 |
 | VELVET `0xbf927b84…` | 108.3% | $40,984 | $44,406 | 52136158 |
 | FLOWER `0x3e12b9d6…` | 105.2% | $89 | $94 | 51409349 |
-| GEN `0xdcdd3a04…` | 101% | $37,616 | $37,979 | 71730747 |
 
 ## Self-check - does a high rake predict anything?
 
