@@ -1,6 +1,6 @@
 # RAKE - Trapped-candle leaderboard (Base)
 
-_Auto-generated 2027-01-01T03:46:18.040Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
+_Auto-generated 2027-01-01T12:35:37.437Z. Every row is a 1h window of real swaps; rake % = share of pool inflow that left through house cohorts (first-block, deployer-funded, lp, repeat). Full event log: [events.jsonl](./events.jsonl)._
 
 | token | rake % | inflow | to the house | window end block |
 |---|---:|---:|---:|---|
@@ -17,9 +17,9 @@ _Auto-generated 2027-01-01T03:46:18.040Z. Every row is a 1h window of real swaps
 | VIBES `0xeffc8815…` | 146.2% | $6,313 | $9,231 | 50747782 |
 | ZEN `0xf43eb8de…` | 133.7% | $42,311 | $56,556 | 52286930 |
 | AERO `0x940181a9…` | 127.8% | $179,712 | $229,649 | 52258061 |
-| GEN `0xdcdd3a04…` | 109% | $21,306 | $23,222 | 77922969 |
+| GEN `0xdcdd3a04…` | 121.1% | $23,058 | $27,917 | 78081400 |
 | VELVET `0xbf927b84…` | 108.3% | $40,984 | $44,406 | 52136158 |
 
 ## Self-check - does a high rake predict anything?
 
-Of 641 high-rake events (≥50%), **3%** were down ≥30% twelve hours later. Base rate across 1070 low-rake events: **4%**. **In this sample, high rake did NOT predict drawdown better than baseline.** The receipts stand either way.
+Of 643 high-rake events (≥50%), **3%** were down ≥30% twelve hours later. Base rate across 1070 low-rake events: **4%**. **In this sample, high rake did NOT predict drawdown better than baseline.** The receipts stand either way.
